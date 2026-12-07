@@ -8,6 +8,9 @@ Kevyt Windows-työpöytäsovellus verkkoyhteyden vasteajan (Ping) sekä lataus- 
 - **Upload:** Mittaa lähetysnopeuden (Mbps)
 - **Valmis `.exe`:** Toimii sellaisenaan Windowsissa ilman erillistä Python-asennusta
 
+## Kehitys
+Toteutettu Pythonilla ja CustomTkinterilla. Kehityksessä ja pakkaamisessa on käytetty AI-apua.
+
 ## Käyttöohje (Windows `.exe`)
 1. Siirry varaston oikean reunan **Releases**-osioon ja avaa uusin julkaisu (**Nopeustesti v1.0.0**).
 2. Lataa liitetiedosto **`nettitesti.exe`**.
