@@ -11,6 +11,9 @@ Kevyt Windows-työpöytäsovellus verkkoyhteyden vasteajan (Ping) sekä lataus- 
 ## Kehitys
 Toteutettu Pythonilla ja CustomTkinterilla. Kehityksessä ja pakkaamisessa on käytetty AI-apua.
 
+## Mittauspalvelin
+Nopeusmittaus (Download ja Upload) käyttää Cloudflaren julkisia testipäätepisteitä. Tulokset heijastavat yhteyttä Cloudflaren verkkoon, joten ne voivat erota hieman esimerkiksi oman operaattorin tai muun palveluntarjoajan mittauspalvelimista.
+
 ## Käyttöohje (Windows `.exe`)
 1. Siirry varaston oikean reunan **Releases**-osioon ja avaa uusin julkaisu (**Nopeustesti v1.0.0**).
 2. Lataa liitetiedosto **`nettitesti.exe`**.
